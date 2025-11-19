@@ -1,0 +1,59 @@
+/* Estilo geral da página */
+body {
+  background-color: #000; /* Fundo preto estilo espaço */
+  color: #ffe81f; /* Amarelo Star Wars */
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  padding: 20px;
+  background-color: #111;
+  border-bottom: 2px solid #ffe81f;
+}
+
+/* Título */
+h1 {
+  font-size: 2em;
+  margin: 0;
+}
+h2 {
+  color: green;
+  margin: 0;
+}
+/* Lista de personagens */
+#lista-personagens {
+  list-style: none; /* Remove marcadores */
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* Cada item da lista */
+#lista-personagens li {
+  background-color: #222;
+  padding: 10px 15px;
+  border: 1px solid #ffe81f;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#lista-personagens li:hover {
+  transform: scale(1.05); /* Efeito ao passar o mouse */
+}
+
+/* Área de detalhes */
+#detalhes-personagem {
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 400px;
+  background-color: #111;
+  border: 2px solid #ffe81f;
+  border-radius: 8px;
+}
